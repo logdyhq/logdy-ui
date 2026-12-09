@@ -1,6 +1,14 @@
-## Logdy UI repository
+## Logdy UI — moved
 
-This repository contains code of a Vue.js application that is a Web UI of [logdy.dev](https://logdy.dev).
+> **This repository has moved into [logdyhq/logdy-core](https://github.com/logdyhq/logdy-core) under [`ui/`](https://github.com/logdyhq/logdy-core/tree/main/ui).**
+>
+> The UI and the Go process are one product: the process compiles the layout and
+> renders the column cells, the UI draws them. The UI now builds directly into
+> the Go embed directory (`http/assets`), so there is no copy step and the
+> committed assets cannot silently drift from the sources.
+>
+> This repository is archived and read-only. Open issues and pull requests
+> against logdy-core instead.
 
 **Navigate to [logdy-core](https://github.com/logdyhq/logdy-core) repository for the Logdy source-code, full documentation and use cases.**
 
